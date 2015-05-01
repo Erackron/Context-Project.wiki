@@ -13,4 +13,4 @@ Ike Rijsdijk, Game Designer and Audio Engineer.
 
 Jorai Rijsdijk, Project Manager and Lead Programmer.
 
-![](https://ptpb.pw/UWfw.jpg =100x125)
+<img src="https://ptpb.pw/UWfw.jpg" style="width:100px;height:125px">
