@@ -8,6 +8,8 @@ Mitchell Hoppenbrouwer, Animator and Product (Brand) Manager.
 
 Martin Koole, Lead Artist and Technical Artist.
 
+![](http://i.imgur.com/ouJhG7T.jpg?1)
+
 Ike Rijsdijk, Game Designer and Audio Engineer.
 
 Jorai Rijsdijk, Project Manager and Lead Programmer.
