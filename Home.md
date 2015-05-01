@@ -1,7 +1,7 @@
 Human Pencils
 
 Liam Clark, Level Editor and QA Tester.
-![](http://i.imgur.com/NQTQywP.jpg =125x)
+![](http://i.imgur.com/NQTQywP.jpg =x125)
 
 Martin Koole, Lead Artist and Technical Artist.
 
