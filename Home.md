@@ -12,4 +12,6 @@ Martin Koole, Lead Artist and Technical Artist.
 
 Ike Rijsdijk, Game Designer and Audio Engineer.
 
+![](http://i.imgur.com/LV42COz.png)
+
 Jorai Rijsdijk, Project Manager and Lead Programmer.
